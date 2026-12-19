@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>kaafitAuto | Genuine, OEM &amp; Ex-Japan Auto Spare Parts in Nairobi, Kenya</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            charcoal: '#0f172a',
+            amberAccent: '#f59e0b',
+            amberHover: '#d97706',
+            mpesa: '#00A859',
+            mpesaDark: '#008a48',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes slideInRight {
+      from { transform: translateX(100%); }
+      to { transform: translateX(0); }
+    }
+    .animate-slide-in { animation: slideInRight 0.25s ease-out forwards; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in { animation: fadeIn 0.2s ease-out forwards; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-amber-200 selection:text-slate-900">
+
+  <!-- TOP INFO BAR -->
+  <div class="bg-slate-950 text-slate-300 text-xs border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 py-1.5 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 truncate">
+        <span class="inline-flex h-2 w-2 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
+        <span class="truncate">Dispatching from <strong class="text-white">Kirinyaga Rd &amp; Industrial Area, Nairobi</strong></span>
+      </div>
+      <div class="hidden sm:flex items-center gap-4 text-[11px]">
+        <span class="flex items-center gap-1 text-emerald-400 font-medium">✓ Chassis-Verified Fitment</span>
+        <span>Same-day Nairobi &amp; Kiambu Rider</span>
+        <a href="tel:0184869883" class="text-amber-400 hover:text-amber-300 font-semibold">0184869883</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN HEADER -->
+  <header class="sticky top-0 z-40 bg-slate-900 text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
+      <!-- Brand Logo -->
+      <a href="#top" class="flex items-center gap-2.5 text-left group shrink-0">
+        <!-- Custom Catchy Inline SVG Emblem: Shield + Gear + Verified Checkmark -->
+        <div class="w-10 h-10 shrink-0 transition-transform duration-200 group-hover:scale-105">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full drop-shadow-md">
+            <!-- Dark Charcoal Shield Base -->
+            <path d="M32 4L8 13V30C8 46.5 18.4 58.2 32 61C45.6 58.2 56 46.5 56 30V13L32 4Z" fill="#0f172a" stroke="#f59e0b" stroke-width="3" stroke-linejoin="round"/>
+            <!-- Subtle Inner Gear Arc -->
+            <circle cx="32" cy="30" r="14" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="6 4" opacity="0.9"/>
+            <!-- Bold Emerald Verified Fitment Checkmark -->
+            <path d="M22 31L29 38L44 22" stroke="#10b981" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="leading-none">
+          <div class="text-lg sm:text-xl font-black tracking-tight text-white">kaafit<span class="text-amber-400">Auto</span></div>
+          <div class="text-[9px] text-emerald-400 uppercase tracking-[0.2em] font-extrabold mt-0.5">Verified Fitment</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+        <a href="#catalog-section" class="hover:text-amber-400 transition">Parts</a>
+        <a href="#categories-section" class="hover:text-amber-400 transition">Categories</a>
+        <a href="#b2b-section" class="hover:text-amber-400 transition">B2B / Garages</a>
+        <a href="#faq-section" class="hover:text-amber-400 transition">FAQ</a>
+      </nav>
+
+      <!-- Cart Button -->
+      <div class="flex items-center gap-2">
+        <button onclick="toggleCart(true)" class="relative flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm px-3.5 py-2 rounded-lg transition shadow-sm">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+          </svg>
+          <span class="hidden sm:inline">Cart</span>
+          <span id="cart-badge" class="bg-slate-950 text-amber-400 text-xs font-extrabold px-1.5 py-0.5 rounded-full min-w-[20px] text-center">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- STICKY PART FINDER BAR -->
+  <section id="sticky-part-finder" class="sticky top-16 z-30 bg-white border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 py-2.5">
+      <!-- Mobile Toggle Pill -->
+      <div class="flex items-center justify-between md:hidden">
+        <button onclick="toggleMobileFinder()" class="flex-1 flex items-center justify-between gap-2 bg-slate-900 text-white px-4 py-2.5 rounded-xl text-sm font-semibold shadow-sm">
+          <span class="flex items-center gap-2">
+            <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z" />
+            </svg>
+            <span>Part Finder (Make, Model, Chassis)</span>
+          </span>
+          <svg id="mobile-finder-chevron" class="w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Finder Form -->
+      <form id="finder-form" onsubmit="event.preventDefault(); applyFilters();" class="hidden md:grid grid-cols-2 lg:grid-cols-8 gap-2 pt-2.5 md:pt-0 items-end">
+        <!-- Make -->
+        <div>
+          <label class="block text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-1">Make</label>
+          <select id="filter-make" onchange="onMakeChange()" class="w-full h-9 px-2 rounded-lg border border-slate-300 bg-slate-50 text-xs font-medium focus:outline-none focus:ring-2 focus:ring-amber-500">
+            <option value="">All Makes</option>
+          </select>
+        </div>
+
+        <!-- Model -->
+        <div>
+          <label class="block text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-1">Model</label>
+          <select id="filter-model" class="w-full h-9 px-2 rounded-lg border border-slate-300 bg-slate-50 text-xs font-medium focus:outline-none focus:ring-2 focus:ring-amber-500">
+            <option value="">All Models</option>
+          </select>
+        </div>
+
+        <!-- Year -->
+        <div>
+          <label class="block text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-1">Year</label>
+          <select id="filter-year" class="w-full h-9 px-2 rounded-lg border border-slate-300 bg-slate-50 text-xs font-medium focus:outline-none focus:ring-2 focus:ring-amber-500">
+            <option value="">Any Year</option>
+          </select>
+        </div>
+
+        <!-- Chassis / Engine Code -->
+        <div>
+          <label class="block text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-1">Chassis / Engine</label>
+          <input id="filter-chassis" type="text" placeholder="NCP120-123456" class="w-full h-9 px-2.5 rounded-lg border border-slate-300 bg-slate-50 text-xs focus:outline-none focus:ring-2 focus:ring-amber-500" />
+        </div>
+
+        <!-- Category -->
+        <div>
+          <label class="block text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-1">Category</label>
+          <select id="filter-category" class="w-full h-9 px-2 rounded-lg border border-slate-300 bg-slate-50 text-xs font-medium focus:outline-none focus:ring-2 focus:ring-amber-500">
+            <option value="">All Categories</option>
+            <option value="Engines & Gearboxes">Engines &amp; Gearboxes</option>
+            <option value="Suspension & Steering">Suspension &amp; Steering</option>
+            <option value="Brakes & Safety">Brakes &amp; Safety</option>
+            <option value="Cooling & A/C">Cooling &amp; A/C</option>
+            <option value="Body, Lighting & Mirrors">Body, Lighting &amp; Mirrors</option>
+            <option value="Service Kits & Filters">Service Kits &amp; Filters</option>
+          </select>
+        </div>
+
+        <!-- Condition -->
+        <div>
+          <label class="block text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-1">Condition</label>
+          <select id="filter-condition" class="w-full h-9 px-2 rounded-lg border border-slate-300 bg-slate-50 text-xs font-medium focus:outline-none focus:ring-2 focus:ring-amber-500">
+            <option value="">All Grades</option>
+            <option value="Genuine">Genuine</option>
+            <option value="OEM">OEM</option>
+            <option value="Ex-Japan">Ex-Japan</option>
+          </select>
+        </div>
+
+        <!-- Actions -->
+        <div class="col-span-2 flex items-center gap-1.5">
+          <button type="submit" class="flex-1 h-9 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs rounded-lg transition shadow-sm">
+            Find Part
+          </button>
+          <button type="button" onclick="openWhatsAppChassisCheck()" class="flex-1 h-9 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs rounded-lg transition shadow-sm px-2 truncate" title="Send Chassis on WhatsApp">
+            WhatsApp Check
+          </button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- HERO SECTION -->
+  <section id="top" class="relative bg-slate-900 text-white overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-amber-500/20 via-slate-900 to-slate-950"></div>
+    <div class="relative max-w-7xl mx-auto px-4 py-12 sm:py-16 lg:py-20">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800/90 border border-slate-700 text-xs font-semibold text-amber-400 mb-4">
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          Serving Nairobi, Kiambu &amp; All 47 Counties
+        </div>
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-[1.12]">
+          Genuine Car Parts That Actually Fit. <span class="text-amber-400">No Guesswork, No Fakes.</span>
+        </h1>
+        <p class="mt-4 text-sm sm:text-base lg:text-lg text-slate-300 leading-relaxed max-w-2xl">
+          From Toyota, Mazda, and Subaru to Mercedes, Isuzu, and Land Cruiser—we verify every part using your chassis number before you pay a single shilling. Clear pricing in KES, real Nairobi stock, and same-day dispatch countrywide.
+        </p>
+
+        <!-- Hero CTAs -->
+        <div class="mt-7 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+          <button onclick="focusChassisFinder()" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm sm:text-base px-6 py-3.5 rounded-xl transition shadow-lg shadow-amber-500/20">
+            Find My Part by Chassis
+          </button>
+          <button onclick="openWhatsAppMechanicQuote()" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm sm:text-base px-6 py-3.5 rounded-xl transition flex items-center justify-center gap-2 border border-emerald-500/40">
+            <span>WhatsApp a Mechanic Quote</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-STEP TRUST STRIP -->
+  <section class="bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 py-8 sm:py-10">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="flex gap-4">
+          <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 font-black text-lg flex items-center justify-center shrink-0">1</div>
+          <div>
+            <h3 class="font-extrabold text-slate-900 text-sm sm:text-base">Chassis &amp; Engine Verification</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">Send us your logbook or dashboard chassis number (e.g., <em>NCP120-123456</em>). We confirm exact fitment before packing—so you don't waste money or pay your fundi twice.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 font-black text-lg flex items-center justify-center shrink-0">2</div>
+          <div>
+            <h3 class="font-extrabold text-slate-900 text-sm sm:text-base">Clear Stock &amp; Honest Grades</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">Every item is clearly labeled <strong>Genuine</strong>, <strong>OEM</strong>, or <strong>Ex-Japan</strong>, and marked <strong>In Stock - Nairobi</strong> or <strong>Import Quote (7–14 Days)</strong>. Zero middleman surprises.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="w-10 h-10 rounded-xl bg-slate-900 text-amber-400 font-black text-lg flex items-center justify-center shrink-0">3</div>
+          <div>
+            <h3 class="font-extrabold text-slate-900 text-sm sm:text-base">Countrywide Dispatch &amp; Secure Payment</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">Pay via M-Pesa <strong>Send Money</strong>, Paybill/Till, or Pay-on-Delivery in Nairobi. Same-day rider in CBD, Kahawa, Westlands &amp; Kilimani; overnight courier to Mombasa, Kisumu, Nakuru, Eldoret &amp; Meru.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORY CARDS (CLICKABLE FILTERING) -->
+  <section id="categories-section" class="max-w-7xl mx-auto px-4 py-10 sm:py-12">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Browse by System</span>
+        <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">Shop Spare Parts by Category</h2>
+      </div>
+      <button onclick="clearFilters()" class="text-xs font-bold text-slate-600 hover:text-amber-600 underline text-left sm:text-right">View All Parts</button>
+    </div>
+
+    <div id="category-cards-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <!-- Populated by JS -->
+    </div>
+  </section>
+
+  <!-- INTERACTIVE PRODUCT CATALOG & SEO MAKE LANDING TABS -->
+  <section id="catalog-section" class="bg-slate-100 border-y border-slate-200 py-10 sm:py-12">
+    <div class="max-w-7xl mx-auto px-4">
+      <!-- Make Tabs (SEO Landing Switcher) -->
+      <div class="mb-5">
+        <div class="text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-2">Filter by Make / Vehicle Group:</div>
+        <div id="make-tabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Dynamic SEO Banner -->
+      <div id="seo-banner" class="bg-slate-900 text-white rounded-2xl p-5 sm:p-6 mb-6 flex flex-col md:flex-row md:items-center justify-between gap-4 shadow-sm">
+        <div>
+          <h2 id="seo-banner-title" class="text-lg sm:text-2xl font-black tracking-tight">All Genuine, OEM &amp; Ex-Japan Spare Parts in Kenya</h2>
+          <p id="seo-banner-desc" class="text-xs sm:text-sm text-slate-300 mt-1 max-w-2xl">Showing verified Nairobi inventory and fast import quotes across JDM hatchbacks, SUVs/4x4s, European cars, pickups, and matatus.</p>
+        </div>
+        <div class="flex items-center gap-2 shrink-0 text-[11px]">
+          <span class="px-2.5 py-1 rounded-full bg-emerald-950 border border-emerald-700 text-emerald-300 font-semibold">● In Stock - Nairobi</span>
+          <span class="px-2.5 py-1 rounded-full bg-amber-950 border border-amber-700 text-amber-300 font-semibold">● Import Quote</span>
+        </div>
+      </div>
+
+      <!-- Active Filter Pills -->
+      <div id="active-filter-tags" class="hidden flex-wrap items-center gap-2 mb-5"></div>
+
+      <!-- Parts Grid -->
+      <div id="parts-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-5">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- Empty State -->
+      <div id="empty-state" class="hidden bg-white border border-slate-200 rounded-2xl p-8 sm:p-12 text-center shadow-sm">
+        <h3 class="text-lg font-bold text-slate-900">Can't find that exact part online?</h3>
+        <p class="text-sm text-slate-500 mt-1 max-w-md mx-auto">Send your chassis/engine code to our Kirinyaga Rd team on WhatsApp for an instant stock check or 7–14 day import quote.</p>
+        <div class="mt-5 flex flex-wrap justify-center gap-3">
+          <button onclick="openWhatsAppChassisCheck()" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm px-5 py-2.5 rounded-xl transition">WhatsApp Chassis Check</button>
+          <button onclick="clearFilters()" class="bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-sm px-5 py-2.5 rounded-xl transition">Reset All Filters</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- B2B / FUNDI & GARAGE PARTNER PROGRAM SECTION -->
+  <section id="b2b-section" class="bg-slate-900 text-white py-12 sm:py-16">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+        <div>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-300 text-xs font-bold uppercase tracking-wider mb-3">
+            Nairobi &amp; Kiambu Garages
+          </span>
+          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight leading-tight">
+            B2B Fundi &amp; Garage Partner Program
+          </h2>
+          <p class="mt-3 text-sm sm:text-base text-slate-300 leading-relaxed">
+            Tired of chasing parts on Kirinyaga Road or explaining to a client why the wrong brake pad arrived? Activate a wholesale Trade Account for your garage, fleet, or matatu sacco and stay on the lift.
+          </p>
+          <div class="mt-6">
+            <button onclick="openWhatsAppTrade()" class="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-sm px-6 py-3.5 rounded-xl transition shadow-lg">
+              Reply TRADE on WhatsApp to Activate
+            </button>
+            <p class="text-[11px] text-slate-400 mt-2">No minimum order to start. Instant approval for workshops in Nairobi &amp; Kiambu.</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-4">
+            <div class="text-amber-400 font-extrabold text-sm mb-1">✅ Priority Chassis Checks</div>
+            <p class="text-xs text-slate-300 leading-relaxed">Send the logbook/VIN on WhatsApp and get exact fitment confirmation in under 10 minutes.</p>
+          </div>
+          <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-4">
+            <div class="text-amber-400 font-extrabold text-sm mb-1">💰 Wholesale Trade Pricing</div>
+            <p class="text-xs text-slate-300 leading-relaxed">Genuine, OEM, and clean Ex-Japan rates structured to give your workshop real margins.</p>
+          </div>
+          <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-4">
+            <div class="text-amber-400 font-extrabold text-sm mb-1">🏍️ Same-Day Rider Dispatch</div>
+            <p class="text-xs text-slate-300 leading-relaxed">Direct to your gate in CBD, Thika Rd, Kahawa, Ruaka, Kiambu, Westlands, and Kilimani.</p>
+          </div>
+          <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-4">
+            <div class="text-amber-400 font-extrabold text-sm mb-1">🧾 Clear Order Receipts</div>
+            <p class="text-xs text-slate-300 leading-relaxed">Itemized digital receipts issued instantly on every order for clean garage and fleet record-keeping.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ ACCORDION -->
+  <section id="faq-section" class="max-w-4xl mx-auto px-4 py-12 sm:py-16">
+    <div class="text-center mb-8">
+      <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Straight Answers</span>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Frequently Asked Questions</h2>
+    </div>
+
+    <div class="space-y-3">
+      <details class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 group shadow-sm" open>
+        <summary class="font-bold text-sm sm:text-base text-slate-900 cursor-pointer list-none flex justify-between items-center gap-3">
+          <span>What if a part arrives and doesn't fit my car?</span>
+          <span class="text-amber-500 font-black text-lg group-open:rotate-45 transition-transform shrink-0">+</span>
+        </summary>
+        <p class="mt-2.5 text-xs sm:text-sm text-slate-600 leading-relaxed">If we verified your chassis number and the part doesn't fit, we exchange it or refund your money in full within <strong>7 days</strong>—no stories. Keep the original box and make sure it hasn't been greased up or fitted. Electrical parts (sensors, ECUs) can only be exchanged if faulty on arrival and diagnosed by a qualified mechanic.</p>
+      </details>
+
+      <details class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 group shadow-sm">
+        <summary class="font-bold text-sm sm:text-base text-slate-900 cursor-pointer list-none flex justify-between items-center gap-3">
+          <span>Do your parts come with a warranty?</span>
+          <span class="text-amber-500 font-black text-lg group-open:rotate-45 transition-transform shrink-0">+</span>
+        </summary>
+        <div class="mt-2.5 text-xs sm:text-sm text-slate-600 leading-relaxed space-y-1.5">
+          <p><strong>• Genuine &amp; OEM New Parts:</strong> 6 to 12 months manufacturer warranty against defects.</p>
+          <p><strong>• Ex-Japan Engines &amp; Gearboxes:</strong> 30-day start-up and performance guarantee (provided installation is done by a qualified mechanic with fresh oil and filters).</p>
+          <p><strong>• Service &amp; Wear Items (pads, belts, filters):</strong> Guaranteed genuine on delivery; covered against manufacturing defects only.</p>
+        </div>
+      </details>
+
+      <details class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 group shadow-sm">
+        <summary class="font-bold text-sm sm:text-base text-slate-900 cursor-pointer list-none flex justify-between items-center gap-3">
+          <span>How do I avoid fake parts?</span>
+          <span class="text-amber-500 font-black text-lg group-open:rotate-45 transition-transform shrink-0">+</span>
+        </summary>
+        <p class="mt-2.5 text-xs sm:text-sm text-slate-600 leading-relaxed">All Genuine and OEM items come in factory-sealed packaging with verifiable batch codes or QR labels where applicable. You're welcome to inspect the part with your mechanic before releasing payment for Nairobi deliveries.</p>
+      </details>
+
+      <details class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 group shadow-sm">
+        <summary class="font-bold text-sm sm:text-base text-slate-900 cursor-pointer list-none flex justify-between items-center gap-3">
+          <span>Do you offer B2B accounts for mechanics, garages, and fleet managers?</span>
+          <span class="text-amber-500 font-black text-lg group-open:rotate-45 transition-transform shrink-0">+</span>
+        </summary>
+        <p class="mt-2.5 text-xs sm:text-sm text-slate-600 leading-relaxed">Yes. Apply for a <strong>Trade / Fundi Account</strong> to get wholesale pricing, priority stock reservations in Nairobi, a dedicated WhatsApp line for fast multi-part quotes, itemized digital receipts, and flexible terms after your first three completed orders.</p>
+      </details>
+
+      <details class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 group shadow-sm">
+        <summary class="font-bold text-sm sm:text-base text-slate-900 cursor-pointer list-none flex justify-between items-center gap-3">
+          <span>How much is delivery outside Nairobi?</span>
+          <span class="text-amber-500 font-black text-lg group-open:rotate-45 transition-transform shrink-0">+</span>
+        </summary>
+        <p class="mt-2.5 text-xs sm:text-sm text-slate-600 leading-relaxed">Upcountry parcels are dispatched same day via trusted courier hubs (Wells Fargo, G4S, or reliable matatu/shuttle parcels on request). Typical fees range from <strong>KES 350 to KES 800</strong> depending on weight and town (Mombasa, Kisumu, Nakuru, Eldoret, Nyeri, Meru, etc.).</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-950 text-slate-300 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 py-10">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-8 border-b border-slate-800 text-sm">
+        <div>
+          <!-- Footer Logo -->
+          <div class="flex items-center gap-2.5 mb-3">
+            <div class="w-9 h-9 shrink-0">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                <path d="M32 4L8 13V30C8 46.5 18.4 58.2 32 61C45.6 58.2 56 46.5 56 30V13L32 4Z" fill="#0f172a" stroke="#f59e0b" stroke-width="3" stroke-linejoin="round"/>
+                <circle cx="32" cy="30" r="14" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="6 4" opacity="0.9"/>
+                <path d="M22 31L29 38L44 22" stroke="#10b981" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="leading-none">
+              <div class="text-lg font-black tracking-tight text-white">kaafit<span class="text-amber-400">Auto</span></div>
+              <div class="text-[9px] text-emerald-400 uppercase tracking-[0.2em] font-extrabold mt-0.5">Verified Fitment</div>
+            </div>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed">Verified Genuine, OEM &amp; Ex-Japan auto spare parts for all vehicle types across Kenya. Chassis-checked before dispatch.</p>
+        </div>
+        <div>
+          <h4 class="font-bold text-white mb-2.5 text-xs uppercase tracking-wider">Quick Links</h4>
+          <ul class="space-y-1.5 text-xs text-slate-400">
+            <li><a href="#catalog-section" class="hover:text-amber-400">Browse All Parts</a></li>
+            <li><a href="#categories-section" class="hover:text-amber-400">Shop by Category</a></li>
+            <li><a href="#b2b-section" class="hover:text-amber-400">B2B / Garage Accounts</a></li>
+            <li><a href="#faq-section" class="hover:text-amber-400">Returns &amp; Warranty FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-white mb-2.5 text-xs uppercase tracking-wider">Nairobi &amp; Kiambu Dispatch</h4>
+          <ul class="space-y-1.5 text-xs text-slate-400">
+            <li>Kirinyaga Road Branch, Nairobi CBD</li>
+            <li>Industrial Area Warehouse, Enterprise Rd</li>
+            <li>Same-day rider: CBD, Kahawa, Westlands, Kilimani, Ruaka &amp; Kiambu</li>
+            <li>Mon–Sat, 8:00 AM – 6:00 PM</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-white mb-2.5 text-xs uppercase tracking-wider">Contact &amp; Payments</h4>
+          <ul class="space-y-1.5 text-xs text-slate-400">
+            <li>Call / SMS: <a href="tel:0184869883" class="text-amber-400 hover:underline font-semibold">0184869883</a></li>
+            <li>WhatsApp: <button type="button" onclick="openWhatsAppMechanicQuote()" class="text-emerald-400 hover:underline font-semibold">0184869883</button></li>
+            <li>M-Pesa Send Money: <strong class="text-emerald-400">0184869883</strong></li>
+            <li>Paybill / Till available at checkout</li>
+            <li>Email: sales@kaafitauto.co.ke</li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-slate-500">
+        <span>© 2026 kaafitAuto. All rights reserved.</span>
+        <span>Built for Kenya's Roads 🇰🇪</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SLIDE-OVER CART DRAWER -->
+  <div id="cart-overlay" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-xs">
+    <div class="absolute inset-0" onclick="toggleCart(false)"></div>
+    <aside class="absolute right-0 top-0 h-full w-full max-w-md bg-white shadow-2xl flex flex-col animate-slide-in">
+      <!-- Drawer Header -->
+      <div class="px-5 py-4 bg-slate-900 text-white flex items-center justify-between">
+        <div>
+          <h3 class="font-extrabold text-base">Your Parts Cart</h3>
+          <p id="cart-header-count" class="text-xs text-slate-400">0 items</p>
+        </div>
+        <button onclick="toggleCart(false)" class="p-2 rounded-lg hover:bg-slate-800 text-slate-300 transition" aria-label="Close cart">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Drawer Body -->
+      <div class="flex-1 overflow-y-auto p-5 space-y-5">
+        <div id="cart-items-container" class="space-y-3"></div>
+
+        <!-- Empty Cart State -->
+        <div id="cart-empty" class="py-12 text-center">
+          <p class="text-sm font-semibold text-slate-700">Your cart is empty</p>
+          <p class="text-xs text-slate-500 mt-1">Browse the catalog to add Genuine, OEM, or Ex-Japan parts.</p>
+        </div>
+
+        <!-- Checkout Form -->
+        <div id="checkout-section" class="hidden space-y-5 pt-4 border-t border-slate-200">
+          <!-- Delivery Zone Selector -->
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Delivery Zone</label>
+            <select id="delivery-hub" onchange="renderCart()" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 bg-slate-50 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-amber-500">
+              <option value="nairobi">Nairobi Same-Day Rider (CBD, Kahawa, Westlands, Kilimani, Thika Rd) — KES 350</option>
+              <option value="mombasa">Mombasa (Wells Fargo / G4S Overnight) — KES 650</option>
+              <option value="kisumu">Kisumu (G4S / Matatu Parcel) — KES 600</option>
+              <option value="nakuru">Nakuru (Same-Day / Overnight) — KES 450</option>
+              <option value="eldoret">Eldoret (Next-Day Courier) — KES 550</option>
+              <option value="meru">Meru (Overnight Courier / Shuttle) — KES 550</option>
+            </select>
+            <p id="hub-dispatch-note" class="mt-1.5 text-[11px] text-slate-500 bg-slate-50 border border-slate-200 rounded-lg px-2.5 py-1.5"></p>
+          </div>
+
+          <!-- Payment Method Tabs (NO STK PUSH) -->
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Payment Method</label>
+            <div class="grid grid-cols-3 gap-1.5 mb-3">
+              <button type="button" onclick="selectPayment('sendmoney')" id="pay-tab-sendmoney" class="pay-tab text-[11px] font-bold py-2 px-1.5 rounded-lg border transition">M-Pesa Send Money</button>
+              <button type="button" onclick="selectPayment('paybill')" id="pay-tab-paybill" class="pay-tab text-[11px] font-bold py-2 px-1.5 rounded-lg border transition">Paybill / Till</button>
+              <button type="button" onclick="selectPayment('pod')" id="pay-tab-pod" class="pay-tab text-[11px] font-bold py-2 px-1.5 rounded-lg border transition">Pay on Delivery</button>
+            </div>
+
+            <!-- Send Money Instructions -->
+            <div id="pay-details-sendmoney" class="bg-emerald-50 border border-emerald-200 rounded-xl p-3 space-y-2.5">
+              <div class="text-xs font-bold text-emerald-950">M-Pesa Send Money Instructions</div>
+              <ol class="text-[11px] text-emerald-900 space-y-1 list-decimal list-inside">
+                <li>Go to M-Pesa → <strong>Send Money</strong></li>
+                <li>Enter Phone: <strong class="font-mono text-xs">0184869883</strong> <button type="button" onclick="copyText('0184869883', 'Phone number 0184869883 copied!')" class="ml-1 text-[10px] font-bold bg-emerald-600 text-white px-1.5 py-0.5 rounded">Copy</button></li>
+                <li>Account Name: <strong>kaafitAuto</strong></li>
+              </ol>
+              <div>
+                <label class="block text-[10px] font-bold uppercase text-emerald-900 mb-1">M-Pesa Confirmation Code / Transaction ID</label>
+                <input id="mpesa-code" type="text" placeholder="e.g. SLK48X9P2Q" class="w-full px-3 py-2 rounded-lg border border-emerald-300 bg-white text-sm font-mono uppercase focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+              </div>
+            </div>
+
+            <!-- Paybill / Buy Goods Till Instructions -->
+            <div id="pay-details-paybill" class="hidden bg-emerald-50 border border-emerald-200 rounded-xl p-3 space-y-2 text-xs">
+              <div class="flex items-center justify-between">
+                <span class="text-emerald-800 font-medium">Paybill Number:</span>
+                <strong class="font-mono text-emerald-950">XXXXXX</strong>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-emerald-800 font-medium">Account Number:</span>
+                <strong id="order-ref-paybill" class="font-mono text-emerald-950">KA-8492</strong>
+              </div>
+              <div class="pt-1.5 border-t border-emerald-200 flex items-center justify-between">
+                <span class="text-emerald-800 font-medium">Or Buy Goods Till:</span>
+                <strong class="font-mono text-emerald-950">XXXXXX</strong>
+              </div>
+            </div>
+
+            <!-- Pay on Delivery -->
+            <div id="pay-details-pod" class="hidden bg-amber-50 border border-amber-200 rounded-xl p-3">
+              <div class="text-xs font-bold text-amber-900">Nairobi Orders Only</div>
+              <p class="text-[11px] text-amber-800 mt-1">Inspect your parts with your mechanic when our rider arrives before paying via M-Pesa or cash.</p>
+            </div>
+          </div>
+
+          <!-- Order Summary -->
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5 space-y-1.5 text-sm">
+            <div class="flex justify-between text-slate-600">
+              <span>Subtotal</span>
+              <span id="cart-subtotal" class="font-semibold text-slate-900">KES 0</span>
+            </div>
+            <div class="flex justify-between text-slate-600">
+              <span>Estimated Dispatch</span>
+              <span id="cart-delivery" class="font-semibold text-slate-900">KES 0</span>
+            </div>
+            <div class="flex justify-between pt-2 border-t border-slate-200 text-base font-extrabold text-slate-900">
+              <span>Total</span>
+              <span id="cart-total">KES 0</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Order Confirmation Screen -->
+        <div id="order-confirmation" class="hidden bg-emerald-50 border border-emerald-200 rounded-2xl p-5 text-center space-y-3 animate-fade-in">
+          <div class="w-12 h-12 mx-auto rounded-full bg-emerald-600 text-white flex items-center justify-center">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+          </div>
+          <h4 class="text-base font-extrabold text-emerald-950">Order Received!</h4>
+          <p id="confirm-message" class="text-xs text-emerald-800 leading-relaxed"></p>
+          <button onclick="sendReceiptToWhatsApp()" class="w-full py-2.5 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold rounded-xl transition">
+            Send Order Receipt to WhatsApp
+          </button>
+          <button onclick="resetAfterOrder()" class="w-full py-2.5 bg-slate-900 text-white text-xs font-bold rounded-xl hover:bg-slate-800 transition">
+            Continue Shopping
+          </button>
+        </div>
+      </div>
+
+      <!-- Drawer Footer -->
+      <div id="cart-footer" class="hidden p-4 border-t border-slate-200 bg-white">
+        <button onclick="completeOrder()" class="w-full py-3 bg-mpesa hover:bg-mpesaDark text-white font-extrabold text-sm rounded-xl transition shadow-sm">
+          Confirm Order
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-slate-900 text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl shadow-xl border border-slate-700 flex items-center gap-2">
+    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+    <span id="toast-text">Action completed</span>
+  </div>
+
+  <script>
+    // ==============================
+    // DATA
+    // ==============================
+    const MAKES_MODELS = {
+      Toyota: ['Vitz', 'Fielder', 'Axio', 'Premio', 'Land Cruiser Prado', 'Hilux', 'Hiace'],
+      Mazda: ['CX-5', 'Demio', 'Axela', 'Atenza'],
+      Subaru: ['Forester', 'Impreza', 'Outback', 'XV'],
+      Nissan: ['X-Trail', 'Note', 'Navara', 'Urvan/NV350'],
+      'Mercedes-Benz': ['C-Class (W204/W205)', 'E-Class (W212)', 'GLE'],
+      Volkswagen: ['Golf', 'Tiguan', 'Passat'],
+      Isuzu: ['D-Max', 'NQR', 'NMR']
+    };
+
+    const CATEGORIES = [
+      { id: 'Engines & Gearboxes', desc: 'Ex-Japan engines, CVT/auto gearboxes, turbos, injectors & mounts.', priceNote: 'Mounts from KES 8,500 | Engines from KES 65,000' },
+      { id: 'Suspension & Steering', desc: 'Shock absorbers, control arms, tie rods, ball joints & steering racks.', priceNote: 'From KES 2,800 per side' },
+      { id: 'Brakes & Safety', desc: 'Ceramic brake pads, ventilated rotors, calipers, bearings & ABS sensors.', priceNote: 'From KES 3,200 per set' },
+      { id: 'Cooling & A/C', desc: 'Radiators, cooling fans, water pumps, thermostats & A/C compressors.', priceNote: 'Thermostats from KES 1,800 | Radiators from KES 9,500' },
+      { id: 'Body, Lighting & Mirrors', desc: 'Headlights, taillights, bumpers, side mirrors, grilles & fog lights.', priceNote: 'From KES 2,500' },
+      { id: 'Matatu/Commercial', label: 'Matatu/Commercial', title: 'Hiace, NV350 Urvan & Matatu Commercial Fleet Spares', desc: 'High-durability injectors, alternators, and timing kits with itemized order receipts.' }
+    ];
+
+    const MAKE_TABS = [
+      { id: 'All', label: 'All Makes', title: 'All Genuine, OEM & Ex-Japan Spare Parts in Kenya', desc: 'Verified Nairobi inventory and fast import quotes across JDM hatchbacks, SUVs/4x4s, European cars, pickups, and matatus.' },
+      { id: 'Toyota', label: 'Toyota', title: 'Genuine Toyota Spare Parts in Kenya – Vitz, Fielder, Axio, Prado, Hilux', desc: 'Fast-moving service kits, suspension, Denso injectors, and body parts verified by chassis number.' },
+      { id: 'Mazda', label: 'Mazda', title: 'Mazda SkyActiv-G & SkyActiv-D Spare Parts – CX-5, Demio, Axela', desc: 'Ceramic brake pads, rotors, filters, and suspension built for Kenyan roads.' },
+      { id: 'Subaru', label: 'Subaru', title: 'Subaru Boxer Engine & Suspension Parts – Forester, Impreza, XV', desc: 'OEM Japanese control arms, cooling kits, and service bundles backed by warranty.' },
+      { id: 'Nissan', label: 'Nissan', title: 'Nissan SUV, Hatchback & NV350 Matatu Spares – X-Trail, Note, Navara', desc: 'Genuine NS-3 CVT fluid, YD25 timing kits, and tested electrical units.' },
+      { id: 'Mercedes-Benz', label: 'Mercedes-Benz', title: 'Mercedes-Benz & European OEM Parts – C-Class, E-Class, VW', desc: 'Verified German-spec electrical, braking, and lighting parts with 7–14 day import quotes.' },
+      { id: 'Isuzu/Pickups', label: 'Isuzu/Pickups', title: 'Isuzu D-Max, Hilux & Commercial Pickup Spare Parts Kenya', desc: 'Heavy-duty clutch kits, stabilizer links, and filters built for workhorse reliability.' },
+      { id: 'Matatu/Commercial', label: 'Matatu/Commercial', title: 'Hiace, NV350 Urvan & Matatu Commercial Fleet Spares', desc: 'High-durability injectors, alternators, and timing kits with clear itemized digital receipts.' }
+    ];
+
+    const HUB_INFO = {
+      nairobi: { label: 'Nairobi Same-Day Rider', fee: 350, note: 'CBD, Kahawa, Westlands, Kilimani & Thika Rd. Pay-on-delivery eligible.' },
+      mombasa: { label: 'Mombasa (Wells Fargo / G4S)', fee: 650, note: 'Overnight courier dispatch for orders confirmed before 4 PM.' },
+      kisumu: { label: 'Kisumu (G4S / Matatu Parcel)', fee: 600, note: 'Next-day arrival via G4S or trusted shuttle parcel.' },
+      nakuru: { label: 'Nakuru (Same-Day / Overnight)', fee: 450, note: 'Same-day matatu parcel before 1 PM or overnight G4S.' },
+      eldoret: { label: 'Eldoret (Next-Day Courier)', fee: 550, note: 'Overnight courier via Wells Fargo / G4S.' },
+      meru: { label: 'Meru (Overnight Shuttle / Courier)', fee: 550, note: 'Reliable next-day parcel dispatch from Nairobi.' }
+    };
+
+    const PARTS = [
+      { id: 1, name: 'Full Service Kit (Oil, Air & Cabin Filters)', make: 'Toyota', model: 'Premio / Axio / Fielder', year: '2007–2024', chassis: 'NZT260 1NZ-FE 1ZR-FE', category: 'Service Kits & Filters', condition: 'Genuine', stock: 'In Stock - Nairobi', warranty: '12-Mo Warranty', price: 4500, group: 'Toyota' },
+      { id: 2, name: 'Ex-Japan Engine Assembly (1NZ-FE 1.5L)', make: 'Toyota', model: 'Vitz / Fielder / Axio', year: '2008–2020', chassis: 'NCP120 NCP131 NZE141', category: 'Engines & Gearboxes', condition: 'Ex-Japan', stock: 'In Stock - Nairobi', warranty: '30-Day Start-Up Guarantee', price: 68000, group: 'Toyota' },
+      { id: 3, name: 'Rear Gas Shock Absorbers (Pair)', make: 'Toyota', model: 'Land Cruiser Prado J150', year: '2010–2023', chassis: 'TRJ150 GRJ150 2TR-FE', category: 'Suspension & Steering', condition: 'Genuine', stock: 'In Stock - Nairobi', warranty: '12-Mo Warranty', price: 24000, group: 'Toyota' },
+      { id: 4, name: 'Front Lower Control Arm (RH/LH)', make: 'Subaru', model: 'Forester SJ5 / SJG', year: '2013–2018', chassis: 'SJ5 SJG FB20 FA20', category: 'Suspension & Steering', condition: 'OEM', stock: 'In Stock - Nairobi', warranty: '6-Mo Warranty', price: 12800, group: 'Subaru' },
+      { id: 5, name: 'Air & Cabin Filter Combo (Boxer)', make: 'Subaru', model: 'Impreza / XV', year: '2012–2019', chassis: 'GP2 GJ3 FB16 FB20', category: 'Service Kits & Filters', condition: 'OEM', stock: 'In Stock - Nairobi', warranty: '6-Mo Warranty', price: 2900, group: 'Subaru' },
+      { id: 6, name: 'Ceramic Front Brake Pads (SkyActiv-G)', make: 'Mazda', model: 'CX-5 KE / KF', year: '2012–2023', chassis: 'KEEFW KF5P PE-VPS', category: 'Brakes & Safety', condition: 'Genuine', stock: 'In Stock - Nairobi', warranty: '12-Mo Warranty', price: 6800, group: 'Mazda' },
+      { id: 7, name: 'Rear Brake Disc Rotors (Pair)', make: 'Mazda', model: 'Demio DJ3FS / DJ5FS', year: '2014–2022', chassis: 'DJ3FS DJ5FS P3-VPS', category: 'Brakes & Safety', condition: 'OEM', stock: 'In Stock - Nairobi', warranty: '6-Mo Warranty', price: 7400, group: 'Mazda' },
+      { id: 8, name: 'Aluminium Radiator Assembly', make: 'Mazda', model: 'Axela / Atenza', year: '2013–2021', chassis: 'BM5FS GJ2FP', category: 'Cooling & A/C', condition: 'OEM', stock: 'In Stock - Nairobi', warranty: '6-Mo Warranty', price: 11500, group: 'Mazda' },
+      { id: 9, name: 'Genuine NS-3 CVT Transmission Fluid (4L)', make: 'Nissan', model: 'X-Trail T32 / Note E12', year: '2013–2024', chassis: 'NT32 E12 MR20DD', category: 'Service Kits & Filters', condition: 'Genuine', stock: 'In Stock - Nairobi', warranty: '12-Mo Warranty', price: 5800, group: 'Nissan' },
+      { id: 10, name: 'Complete Timing Chain Kit (YD25DDTi)', make: 'Nissan', model: 'Navara / Urvan NV350', year: '2007–2022', chassis: 'D40 E26 YD25DDTi', category: 'Engines & Gearboxes', condition: 'Genuine', stock: 'In Stock - Nairobi', warranty: '12-Mo Warranty', price: 22900, group: 'Matatu/Commercial' },
+      { id: 11, name: 'Adaptive LED Headlight (RH)', make: 'Mercedes-Benz', model: 'C-Class W205', year: '2015–2021', chassis: 'W205 M274', category: 'Body, Lighting & Mirrors', condition: 'Ex-Japan', stock: 'Import Quote', warranty: '30-Day Fitment Guarantee', price: 68000, group: 'Mercedes-Benz' },
+      { id: 12, name: 'Red-Top Ignition Coil Pack (Set of 4)', make: 'Volkswagen', model: 'Golf / Tiguan / Passat', year: '2010–2021', chassis: 'EA888 1.4TSI 2.0TSI', category: 'Engines & Gearboxes', condition: 'OEM', stock: 'In Stock - Nairobi', warranty: '6-Mo Warranty', price: 14500, group: 'Mercedes-Benz' },
+      { id: 13, name: 'Heavy Duty Clutch Kit (4JJ1 / 4HK1)', make: 'Isuzu', model: 'D-Max / NQR', year: '2012–2025', chassis: '4JJ1 4HK1 TFR TFS', category: 'Engines & Gearboxes', condition: 'OEM', stock: 'In Stock - Nairobi', warranty: '6-Mo Warranty', price: 26500, group: 'Isuzu/Pickups' },
+      { id: 14, name: 'Heavy Duty Stabilizer Link Pair', make: 'Toyota', model: 'Hilux Vigo / Revo', year: '2008–2025', chassis: 'KUN25 GUN125 1GD-FTV', category: 'Suspension & Steering', condition: 'OEM', stock: 'In Stock - Nairobi', warranty: '6-Mo Warranty', price: 3800, group: 'Isuzu/Pickups' },
+      { id: 15, name: 'Common Rail Fuel Injector (Denso)', make: 'Toyota', model: 'Hiace KDH200 (Matatu)', year: '2008–2024', chassis: 'KDH200 2KD-FTV 1GD', category: 'Engines & Gearboxes', condition: 'Ex-Japan', stock: 'In Stock - Nairobi', warranty: '30-Day Start-Up Guarantee', price: 18500, group: 'Matatu/Commercial' }
+    ];
+
+    // ==============================
+    // STATE
+    // ==============================
+    let state = {
+      activeTab: 'All',
+      make: '',
+      model: '',
+      year: '',
+      chassis: '',
+      category: '',
+      condition: '',
+      cart: [],
+      paymentMethod: 'sendmoney',
+      orderRef: 'KA-' + Math.floor(1000 + Math.random() * 9000),
+      lastOrderSummary: ''
+    };
+
+    function formatKES(n) {
+      return 'KES ' + n.toLocaleString('en-KE');
+    }
+
+    function init() {
+      const makeSelect = document.getElementById('filter-make');
+      Object.keys(MAKES_MODELS).forEach(m => {
+        const opt = document.createElement('option');
+        opt.value = m;
+        opt.textContent = m;
+        makeSelect.appendChild(opt);
+      });
+
+      const yearSelect = document.getElementById('filter-year');
+      for (let y = 2026; y >= 2005; y--) {
+        const opt = document.createElement('option');
+        opt.value = y;
+        opt.textContent = y;
+        yearSelect.appendChild(opt);
+      }
+
+      document.getElementById('order-ref-paybill').textContent = state.orderRef;
+
+      renderCategories();
+      renderMakeTabs();
+      renderParts();
+      selectPayment('sendmoney');
+      updateCartBadge();
+    }
+
+    function onMakeChange() {
+      const make = document.getElementById('filter-make').value;
+      const modelSelect = document.getElementById('filter-model');
+      modelSelect.innerHTML = '<option value="">All Models</option>';
+      if (make && MAKES_MODELS[make]) {
+        MAKES_MODELS[make].forEach(mod => {
+          const opt = document.createElement('option');
+          opt.value = mod;
+          opt.textContent = mod;
+          modelSelect.appendChild(opt);
+        });
+      }
+    }
+
+    function toggleMobileFinder() {
+      const form = document.getElementById('finder-form');
+      const chev = document.getElementById('mobile-finder-chevron');
+      form.classList.toggle('hidden');
+      form.classList.toggle('grid');
+      chev.classList.toggle('rotate-180');
+    }
+
+    function focusChassisFinder() {
+      const form = document.getElementById('finder-form');
+      if (window.innerWidth < 768 && form.classList.contains('hidden')) {
+        toggleMobileFinder();
+      }
+      const input = document.getElementById('filter-chassis');
+      input.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      setTimeout(() => input.focus(), 350);
+    }
+
+    function applyFilters() {
+      state.make = document.getElementById('filter-make').value;
+      state.model = document.getElementById('filter-model').value;
+      state.year = document.getElementById('filter-year').value;
+      state.chassis = document.getElementById('filter-chassis').value.trim();
+      state.category = document.getElementById('filter-category').value;
+      state.condition = document.getElementById('filter-condition').value;
+      state.activeTab = 'All';
+
+      if (window.innerWidth < 768) {
+        const form = document.getElementById('finder-form');
+        form.classList.add('hidden');
+        form.classList.remove('grid');
+      }
+
+      renderMakeTabs();
+      renderParts();
+      document.getElementById('catalog-section').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function filterByCategory(catId) {
+      state.category = catId;
+      document.getElementById('filter-category').value = catId;
+      renderParts();
+      document.getElementById('catalog-section').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function selectMakeTab(tabId) {
+      state.activeTab = tabId;
+      state.make = '';
+      document.getElementById('filter-make').value = '';
+      renderMakeTabs();
+      renderParts();
+    }
+
+    function clearFilters() {
+      state = { ...state, activeTab: 'All', make: '', model: '', year: '', chassis: '', category: '', condition: '' };
+      document.getElementById('filter-make').value = '';
+      onMakeChange();
+      document.getElementById('filter-year').value = '';
+      document.getElementById('filter-chassis').value = '';
+      document.getElementById('filter-category').value = '';
+      document.getElementById('filter-condition').value = '';
+      renderMakeTabs();
+      renderParts();
+    }
+
+    function renderCategories() {
+      document.getElementById('category-cards-grid').innerHTML = CATEGORIES.map(c => `
+        <button onclick="filterByCategory('${c.id}')" class="bg-white hover:border-amber-500 border border-slate-200 rounded-2xl p-5 text-left transition shadow-sm hover:shadow-md group">
+          <div class="flex items-start justify-between gap-2">
+            <h3 class="font-extrabold text-slate-900 text-base group-hover:text-amber-600 transition">${c.id}</h3>
+            <span class="text-amber-500 font-bold">→</span>
+          </div>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">${c.desc}</p>
+          <div class="mt-3 text-[11px] font-bold text-slate-900 bg-slate-100 px-2.5 py-1 rounded-lg inline-block">${c.priceNote}</div>
+        </button>
+      `).join('');
+    }
+
+    function renderMakeTabs() {
+      const container = document.getElementById('make-tabs');
+      container.innerHTML = MAKE_TABS.map(t => {
+        const active = state.activeTab === t.id;
+        return `
+          <button onclick="selectMakeTab('${t.id}')" class="shrink-0 px-4 py-2 rounded-full text-xs font-bold border transition ${
+            active
+              ? 'bg-amber-500 text-slate-950 border-amber-400 shadow-sm'
+              : 'bg-white text-slate-700 border-slate-300 hover:bg-slate-900 hover:text-white'
+          }">${t.label}</button>
+        `;
+      }).join('');
+
+      const activeMeta = MAKE_TABS.find(t => t.id === state.activeTab) || MAKE_TABS[0];
+      document.getElementById('seo-banner-title').textContent = activeMeta.title;
+      document.getElementById('seo-banner-desc').textContent = activeMeta.desc;
+    }
+
+    function getFilteredParts() {
+      return PARTS.filter(p => {
+        if (state.activeTab !== 'All' && p.group !== state.activeTab && p.make !== state.activeTab) return false;
+        if (state.make && p.make !== state.make) return false;
+        if (state.model && !p.model.toLowerCase().includes(state.model.split(' ')[0].toLowerCase())) return false;
+        if (state.category && p.category !== state.category) return false;
+        if (state.condition && p.condition !== state.condition) return false;
+        if (state.chassis) {
+          const c = state.chassis.toLowerCase();
+          if (!p.chassis.toLowerCase().includes(c) && !p.model.toLowerCase().includes(c) && !p.name.toLowerCase().includes(c)) return false;
+        }
+        return true;
+      });
+    }
+
+    function renderParts() {
+      const filtered = getFilteredParts();
+      const grid = document.getElementById('parts-grid');
+      const empty = document.getElementById('empty-state');
+
+      const tagsContainer = document.getElementById('active-filter-tags');
+      const tags = [];
+      if (state.make) tags.push(`Make: ${state.make}`);
+      if (state.model) tags.push(`Model: ${state.model}`);
+      if (state.year) tags.push(`Year: ${state.year}`);
+      if (state.chassis) tags.push(`Chassis: ${state.chassis}`);
+      if (state.category) tags.push(`Category: ${state.category}`);
+      if (state.condition) tags.push(`Grade: ${state.condition}`);
+
+      if (tags.length > 0) {
+        tagsContainer.classList.remove('hidden');
+        tagsContainer.classList.add('flex');
+        tagsContainer.innerHTML = tags.map(t => `<span class="text-xs font-semibold bg-amber-100 text-amber-900 border border-amber-200 px-2.5 py-1 rounded-full">${t}</span>`).join('') +
+          `<button onclick="clearFilters()" class="text-xs font-bold text-slate-600 hover:text-slate-900 underline ml-1">Clear all</button>`;
+      } else {
+        tagsContainer.classList.add('hidden');
+        tagsContainer.classList.remove('flex');
+      }
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+
+      empty.classList.add('hidden');
+      grid.innerHTML = filtered.map(p => {
+        const inStock = p.stock.includes('In Stock');
+        const condBadge = p.condition === 'Genuine'
+          ? 'bg-slate-900 text-white'
+          : p.condition === 'OEM'
+          ? 'bg-sky-100 text-sky-800 border border-sky-200'
+          : 'bg-purple-100 text-purple-800 border border-purple-200';
+
+        return `
+          <article class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col overflow-hidden">
+            <div class="px-4 pt-4 pb-2 flex items-center justify-between gap-2">
+              <span class="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-md ${condBadge}">${p.condition}</span>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-md border ${
+                inStock ? 'bg-emerald-50 text-emerald-700 border-emerald-200' : 'bg-amber-50 text-amber-700 border-amber-200'
+              }">${inStock ? '● In Stock - Nairobi' : '● Import Quote'}</span>
+            </div>
+            <div class="px-4 py-2 flex-1 flex flex-col">
+              <div class="text-[11px] font-bold text-amber-600">${p.make} • ${p.year}</div>
+              <h3 class="font-bold text-slate-900 text-sm sm:text-[15px] leading-snug mt-0.5">${p.name}</h3>
+              <p class="text-xs text-slate-500 mt-1 flex-1">${p.model} (${p.chassis})</p>
+              <div class="mt-3 inline-flex items-center gap-1 text-[11px] font-semibold text-slate-700 bg-slate-100 px-2.5 py-1 rounded-lg w-fit">
+                🛡️ ${p.warranty}
+              </div>
+            </div>
+            <div class="px-4 pb-4 pt-3 mt-2 border-t border-slate-100 bg-slate-50/50 space-y-2">
+              <div class="flex items-baseline justify-between">
+                <span class="text-[11px] text-slate-500 font-medium">${inStock ? 'Price (KES)' : 'Est. Quote'}</span>
+                <span class="text-lg font-black text-slate-900">${formatKES(p.price)}</span>
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <button onclick="addToCart(${p.id})" class="bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold py-2.5 px-2 rounded-xl transition">Add to Cart</button>
+                <button onclick="openWhatsAppPartQuote(${p.id})" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold py-2.5 px-2 rounded-xl transition">WhatsApp Quote</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // ==============================
+    // WHATSAPP HELPERS
+    // ==============================
+    const WHATSAPP_NUMBER = '254184869883';
+
+    function openWhatsAppChat(message) {
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      window.open(url, '_blank');
+    }
+
+    function openWhatsAppChassisCheck() {
+      const make = document.getElementById('filter-make').value || 'Not specified';
+      const model = document.getElementById('filter-model').value || 'Not specified';
+      const chassis = document.getElementById('filter-chassis').value.trim() || 'Not specified';
+      const msg = `Hello kaafitAuto! Please verify fitment using my chassis number:\n• Make: ${make}\n• Model: ${model}\n• Chassis/Engine: ${chassis}`;
+      openWhatsAppChat(msg);
+    }
+
+    function openWhatsAppMechanicQuote() {
+      const msg = `Hello kaafitAuto! I need a mechanic quote for a genuine/OEM part. Here is my vehicle/chassis number: `;
+      openWhatsAppChat(msg);
+    }
+
+    function openWhatsAppPartQuote(partId) {
+      const p = PARTS.find(x => x.id === partId);
+      if (!p) return;
+      const msg = `Hello kaafitAuto! I'd like a quote & chassis check for:\n• Part: ${p.name}\n• Vehicle: ${p.make} ${p.model} (${p.year})\n• Grade: ${p.condition}\n• Listed Price: ${formatKES(p.price)}\n\nPlease confirm availability & dispatch.`;
+      openWhatsAppChat(msg);
+    }
+
+    function openWhatsAppTrade() {
+      const msg = `TRADE — Hello kaafitAuto! I would like to activate a B2B Garage/Fundi Partner Account.\n• Garage Name: \n• Location (Nairobi/Kiambu): `;
+      openWhatsAppChat(msg);
+    }
+
+    // ==============================
+    // CART & CHECKOUT (SEND MONEY)
+    // ==============================
+    function toggleCart(open) {
+      document.getElementById('cart-overlay').classList.toggle('hidden', !open);
+      if (open) renderCart();
+    }
+
+    function addToCart(partId) {
+      const part = PARTS.find(p => p.id === partId);
+      if (!part) return;
+      const existing = state.cart.find(i => i.id === partId);
+      if (existing) existing.qty += 1;
+      else state.cart.push({ ...part, qty: 1 });
+      updateCartBadge();
+      showToast(`Added "${part.name}" to cart`);
+    }
+
+    function updateQty(partId, delta) {
+      const item = state.cart.find(i => i.id === partId);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) state.cart = state.cart.filter(i => i.id !== partId);
+      updateCartBadge();
+      renderCart();
+    }
+
+    function updateCartBadge() {
+      const total = state.cart.reduce((s, i) => s + i.qty, 0);
+      document.getElementById('cart-badge').textContent = total;
+      document.getElementById('cart-header-count').textContent = `${total} item${total === 1 ? '' : 's'}`;
+    }
+
+    function selectPayment(method) {
+      state.paymentMethod = method;
+      ['sendmoney', 'paybill', 'pod'].forEach(m => {
+        const tab = document.getElementById(`pay-tab-${m}`);
+        const details = document.getElementById(`pay-details-${m}`);
+        if (m === method) {
+          tab.className = 'pay-tab text-[11px] font-bold py-2 px-1.5 rounded-lg border border-emerald-600 bg-emerald-600 text-white transition';
+          details.classList.remove('hidden');
+        } else {
+          tab.className = 'pay-tab text-[11px] font-bold py-2 px-1.5 rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100 transition';
+          details.classList.add('hidden');
+        }
+      });
+    }
+
+    function renderCart() {
+      const container = document.getElementById('cart-items-container');
+      const empty = document.getElementById('cart-empty');
+      const checkout = document.getElementById('checkout-section');
+      const footer = document.getElementById('cart-footer');
+      const confirmBox = document.getElementById('order-confirmation');
+
+      confirmBox.classList.add('hidden');
+
+      if (state.cart.length === 0) {
+        container.innerHTML = '';
+        empty.classList.remove('hidden');
+        checkout.classList.add('hidden');
+        footer.classList.add('hidden');
+        return;
+      }
+
+      empty.classList.add('hidden');
+      checkout.classList.remove('hidden');
+      footer.classList.remove('hidden');
+
+      container.innerHTML = state.cart.map(item => `
+        <div class="flex gap-3 p-3 rounded-xl border border-slate-200 bg-slate-50">
+          <div class="flex-1 min-w-0">
+            <div class="text-xs font-bold text-slate-900 truncate">${item.name}</div>
+            <div class="text-[10px] text-slate-500">${item.make} • ${item.condition}</div>
+            <div class="text-xs font-extrabold text-slate-900 mt-1">${formatKES(item.price * item.qty)}</div>
+          </div>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button onclick="updateQty(${item.id}, -1)" class="w-7 h-7 rounded-lg bg-white border border-slate-300 font-bold">−</button>
+            <span class="w-5 text-center text-xs font-bold">${item.qty}</span>
+            <button onclick="updateQty(${item.id}, 1)" class="w-7 h-7 rounded-lg bg-white border border-slate-300 font-bold">+</button>
+          </div>
+        </div>
+      `).join('');
+
+      const hub = HUB_INFO[document.getElementById('delivery-hub').value];
+      document.getElementById('hub-dispatch-note').textContent = hub.note;
+
+      const subtotal = state.cart.reduce((s, i) => s + i.price * i.qty, 0);
+      document.getElementById('cart-subtotal').textContent = formatKES(subtotal);
+      document.getElementById('cart-delivery').textContent = formatKES(hub.fee);
+      document.getElementById('cart-total').textContent = formatKES(subtotal + hub.fee);
+    }
+
+    function completeOrder() {
+      const hub = HUB_INFO[document.getElementById('delivery-hub').value];
+      const subtotal = state.cart.reduce((s, i) => s + i.price * i.qty, 0);
+      const total = subtotal + hub.fee;
+      const mpesaCode = document.getElementById('mpesa-code').value.trim().toUpperCase();
+
+      let paymentLine = '';
+      if (state.paymentMethod === 'sendmoney') {
+        paymentLine = mpesaCode
+          ? `M-Pesa Send Money Code: <strong>${mpesaCode}</strong>`
+          : `M-Pesa Send Money (to <strong>0184869883</strong> — kaafitAuto)`;
+      } else if (state.paymentMethod === 'paybill') {
+        paymentLine = `Paybill/Till (Account Ref: <strong>${state.orderRef}</strong>)`;
+      } else {
+        paymentLine = `Pay on Delivery (Nairobi only — inspect before paying)`;
+      }
+
+      state.lastOrderSummary = `Order Ref: ${state.orderRef}\nDispatch: ${hub.label}\nTotal: ${formatKES(total)}\nPayment: ${state.paymentMethod.toUpperCase()}${mpesaCode ? ' (' + mpesaCode + ')' : ''}\nItems:\n` +
+        state.cart.map(i => `• ${i.qty}x ${i.name} (${formatKES(i.price * i.qty)})`).join('\n');
+
+      document.getElementById('confirm-message').innerHTML =
+        `Ref <strong>${state.orderRef}</strong> • Dispatch to <strong>${hub.label}</strong><br/>Total: <strong>${formatKES(total)}</strong><br/>${paymentLine}`;
+
+      document.getElementById('checkout-section').classList.add('hidden');
+      document.getElementById('cart-footer').classList.add('hidden');
+      document.getElementById('cart-items-container').innerHTML = '';
+      document.getElementById('order-confirmation').classList.remove('hidden');
+      showToast('Order confirmed!');
+    }
+
+    function sendReceiptToWhatsApp() {
+      openWhatsAppChat('kaafitAuto Order Receipt:\n' + state.lastOrderSummary);
+    }
+
+    function resetAfterOrder() {
+      state.cart = [];
+      state.orderRef = 'KA-' + Math.floor(1000 + Math.random() * 9000);
+      document.getElementById('order-ref-paybill').textContent = state.orderRef;
+      document.getElementById('mpesa-code').value = '';
+      updateCartBadge();
+      toggleCart(false);
+    }
+
+    function copyText(text, msg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast(msg);
+    }
+
+    let toastTimer;
+    function showToast(text) {
+      const el = document.getElementById('toast');
+      document.getElementById('toast-text').textContent = text;
+      el.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.add('hidden'), 2800);
+    }
+
+    window.addEventListener('DOMContentLoaded', init);
+  </script>
+</body>
+</html>
